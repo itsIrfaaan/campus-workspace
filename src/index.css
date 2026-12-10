@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --color-ink:#172033; --color-paper:#f5f7f6; --color-brand:#14594a; --color-line:#d5ddda; --color-danger:#a4282f; }
+body { @apply bg-paper text-ink antialiased; font-family: "Segoe UI", system-ui, sans-serif; }
+h1,h2 { font-family: Georgia, serif; }
